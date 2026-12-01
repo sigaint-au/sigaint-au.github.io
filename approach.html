@@ -5,105 +5,122 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Our Approach • Sigaint</title>
     <meta name="description" content="Sigaint's delivery methodology for infrastructure and security engagements.">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              bg: 'var(--bg)',
-              'bg-elev': 'var(--bg-elev)',
-              ink: 'var(--ink)',
-              'ink-2': 'var(--ink-2)',
-              muted: 'var(--muted)',
-              line: 'var(--line)',
-            }
-          }
-        }
-      }
-    </script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="css/site.css">
 </head>
-<body class="bg-[#f7f7f5] text-black antialiased" data-page="approach">
-    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[300] focus:bg-black focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Skip to content</a>
+<body class="bg-black text-white antialiased" data-page="approach">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[300] focus:bg-[#00C9C8] focus:text-black focus:px-4 focus:py-2 focus:rounded-md focus:font-semibold">Skip to content</a>
+
     <div id="site-nav"></div>
 
-    <header class="page-hero border-b border-gray-200">
-        <div class="max-w-6xl mx-auto px-8 pt-16 pb-14">
+    <header class="sigaint-wallpaper-dark border-b border-[#677381]/25">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10 pt-16 pb-20 lg:pt-20 lg:pb-24">
             <div class="max-w-3xl">
-                <div class="uppercase tracking-[2px] text-xs font-bold text-gray-600 mb-3">METHODOLOGY</div>
-                <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-[-0.04em] mb-5">Structured delivery with defined outcomes</h1>
-                <p class="text-xl text-gray-600 leading-relaxed">
+                <div class="eyebrow-bar mb-5">
+                    <span class="eyebrow-index">01</span>
+                    <span>Methodology</span>
+                </div>
+                <h1 class="hero-heading text-white mb-6">Structured delivery with defined outcomes</h1>
+                <p class="text-lg sm:text-xl text-[#b4bec8] leading-relaxed">
                     Each engagement follows a documented process designed to reduce delivery risk, maintain compliance alignment, and ensure client teams can operate delivered systems independently.
                 </p>
             </div>
         </div>
     </header>
 
-    <main id="main" class="max-w-6xl mx-auto px-8 py-16">
-        <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8 mb-16">
-            <div class="border border-gray-200 rounded-2xl p-8">
-                <div class="text-4xl font-bold text-gray-200 mb-4">01</div>
-                <h2 class="text-xl font-semibold mb-3">Discovery and assessment</h2>
-                <p class="text-gray-600 text-sm leading-relaxed">
-                    Review of current architecture, security controls, operational processes, and compliance obligations. Outputs include a threat model, risk register, and prioritised recommendations.
-                </p>
+    <main id="main" class="bg-black">
+        <section class="max-w-7xl mx-auto px-6 lg:px-10 py-20 lg:py-24 border-b border-[#677381]/20">
+            <div class="eyebrow-bar mb-4">
+                <span class="eyebrow-index">02</span>
+                <span>Delivery Phases</span>
             </div>
-            <div class="border border-gray-200 rounded-2xl p-8">
-                <div class="text-4xl font-bold text-gray-200 mb-4">02</div>
-                <h2 class="text-xl font-semibold mb-3">Architecture and design</h2>
-                <p class="text-gray-600 text-sm leading-relaxed">
-                    Target-state architecture with network boundaries, identity flows, data residency constraints, and control mappings to applicable frameworks. Design is reviewed with client security and engineering stakeholders before build.
-                </p>
+            <h2 class="section-heading text-white mb-6">Four-stage engagement lifecycle</h2>
+            <div class="guideline-rule mb-12"></div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <article class="sigaint-card p-8 sm:p-9">
+                    <div class="font-mono-tech text-3xl font-semibold text-[#00C9C8] mb-5">01</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Discovery and assessment</h3>
+                    <p class="text-sm text-[#9aa5b1] leading-relaxed">
+                        Review of current architecture, security controls, operational processes, and compliance obligations. Outputs include a threat model, risk register, and prioritised recommendations.
+                    </p>
+                </article>
+
+                <article class="sigaint-card p-8 sm:p-9">
+                    <div class="font-mono-tech text-3xl font-semibold text-[#00C9C8] mb-5">02</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Architecture and design</h3>
+                    <p class="text-sm text-[#9aa5b1] leading-relaxed">
+                        Target-state architecture with network boundaries, identity flows, data residency constraints, and control mappings to applicable frameworks. Design is reviewed with client security and engineering stakeholders before build.
+                    </p>
+                </article>
+
+                <article class="sigaint-card p-8 sm:p-9">
+                    <div class="font-mono-tech text-3xl font-semibold text-[#00C9C8] mb-5">03</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Implementation</h3>
+                    <p class="text-sm text-[#9aa5b1] leading-relaxed">
+                        Incremental delivery using infrastructure-as-code and version-controlled change practices. Changes are reviewed and deployed through defined pipelines with policy gates where required.
+                    </p>
+                </article>
+
+                <article class="sigaint-card p-8 sm:p-9">
+                    <div class="font-mono-tech text-3xl font-semibold text-[#00C9C8] mb-5">04</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Handover and support</h3>
+                    <p class="text-sm text-[#9aa5b1] leading-relaxed">
+                        Runbooks, architecture documentation, and training sessions for client teams. A defined post-implementation support period is included in transformation engagements. Ongoing retainer arrangements are available where required.
+                    </p>
+                </article>
             </div>
-            <div class="border border-gray-200 rounded-2xl p-8">
-                <div class="text-4xl font-bold text-gray-200 mb-4">03</div>
-                <h2 class="text-xl font-semibold mb-3">Implementation</h2>
-                <p class="text-gray-600 text-sm leading-relaxed">
-                    Incremental delivery using infrastructure-as-code and version-controlled change practices. Changes are reviewed and deployed through defined pipelines with policy gates where required.
-                </p>
+        </section>
+
+        <section class="sigaint-wallpaper-subtle py-20 lg:py-24 border-b border-[#677381]/20">
+            <div class="max-w-7xl mx-auto px-6 lg:px-10">
+                <div class="max-w-3xl prose-dark">
+                    <div class="eyebrow-bar mb-4">
+                        <span class="eyebrow-index">03</span>
+                        <span>Operating Standards</span>
+                    </div>
+                    <h2 class="section-heading text-white mb-6">Principles</h2>
+                    <div class="guideline-rule mb-8"></div>
+
+                    <h3>Security by design</h3>
+                    <p>
+                        Security controls are incorporated at the architecture stage, not added after deployment. Network segmentation, identity management, and logging requirements are treated as core design inputs.
+                    </p>
+
+                    <h3>Documented change control</h3>
+                    <p>
+                        Infrastructure and application changes are traceable. We favour version-controlled, policy-as-code approaches in environments where audit trails and approval workflows are mandatory.
+                    </p>
+
+                    <h3>Client ownership</h3>
+                    <p>
+                        The objective of implementation work is for client teams to operate and maintain delivered systems. We avoid creating dependencies on proprietary tooling or undocumented configuration.
+                    </p>
+
+                    <h3>Scope discipline</h3>
+                    <p>
+                        Work is delivered against agreed statements of work. Changes to scope, timeline, or deliverables are documented and approved before additional effort is incurred.
+                    </p>
+                </div>
             </div>
-            <div class="border border-gray-200 rounded-2xl p-8">
-                <div class="text-4xl font-bold text-gray-200 mb-4">04</div>
-                <h2 class="text-xl font-semibold mb-3">Handover and support</h2>
-                <p class="text-gray-600 text-sm leading-relaxed">
-                    Runbooks, architecture documentation, and training sessions for client teams. A defined post-implementation support period is included in transformation engagements. Ongoing retainer arrangements are available where required.
-                </p>
+        </section>
+
+        <section class="bg-black py-16">
+            <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                <div>
+                    <h2 class="text-2xl font-semibold text-white mb-1">Ready to scope an engagement?</h2>
+                    <p class="text-sm text-[#9aa5b1]">
+                        Engagement models and indicative pricing are outlined on the <a href="index.html#engagements" class="text-[#00C9C8] hover:underline underline-offset-4">homepage</a>.
+                    </p>
+                </div>
+                <button type="button" data-action="consultation" class="btn-primary px-7 py-3.5 text-sm shrink-0">
+                    <span>Request Consultation</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
             </div>
-        </div>
-
-        <div class="max-w-3xl mx-auto prose-section">
-            <h2 class="section-heading mb-6">Principles</h2>
-
-            <h3>Security by design</h3>
-            <p>
-                Security controls are incorporated at the architecture stage, not added after deployment. Network segmentation, identity management, and logging requirements are treated as core design inputs.
-            </p>
-
-            <h3>Documented change control</h3>
-            <p>
-                Infrastructure and application changes are traceable. We favour version-controlled, policy-as-code approaches in environments where audit trails and approval workflows are mandatory.
-            </p>
-
-            <h3>Client ownership</h3>
-            <p>
-                The objective of implementation work is for client teams to operate and maintain delivered systems. We avoid creating dependencies on proprietary tooling or undocumented configuration.
-            </p>
-
-            <h3>Scope discipline</h3>
-            <p>
-                Work is delivered against agreed statements of work. Changes to scope, timeline, or deliverables are documented and approved before additional effort is incurred.
-            </p>
-        </div>
-
-        <div class="max-w-3xl mx-auto mt-16 pt-10 border-t border-gray-200">
-            <p class="text-gray-600 mb-4">Engagement models and indicative pricing are outlined on the <a href="index.html#pricing" class="text-black hover:underline">homepage</a>.</p>
-            <button type="button" data-action="consultation"
-                    class="brand-button inline-flex items-center px-8 py-3.5 bg-black hover:bg-zinc-900 text-white font-semibold rounded-full text-sm transition-all">
-                Request Consultation
-            </button>
-        </div>
+        </section>
     </main>
 
     <div id="site-footer"></div>

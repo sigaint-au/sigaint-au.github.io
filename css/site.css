@@ -1,129 +1,373 @@
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
 
 :root {
-    --bg: #f7f7f5;
-    --bg-elev: #ffffff;
-    --ink: #0a0a0a;
-    --ink-2: #2a2a2a;
-    --muted: #4b5563;
-    --line: #e5e7eb;
-    --shadow: 0 1px 0 rgba(0, 0, 0, 0.04), 0 12px 32px rgba(0, 0, 0, 0.05);
-    --radius: 14px;
-    --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
-    --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+    /* Official Sigaint Brand Guidelines Palette */
+    --brand-black: #000000;
+    --brand-white: #ffffff;
+    --brand-slate: #677381;
+    --brand-teal: #47817f;
+    --brand-cyan: #00c9c8;
+
+    /* Institutional Surfaces */
+    --bg-dark: #000000;
+    --bg-dark-elev: #0a0e12;
+    --bg-light: #ffffff;
+    --bg-light-alt: #f5f7f8;
+    --ink-light: #ffffff;
+    --ink-light-muted: #b3bdc7;
+    --ink-dark: #000000;
+    --ink-dark-muted: #46505b;
+    --rule-dark: rgba(255, 255, 255, 0.14);
+    --rule-light: rgba(0, 0, 0, 0.12);
+
+    /* Typography */
+    --sans: "Arboria", "Outfit", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+    background-color: var(--brand-black);
+    color: var(--brand-white);
+    scroll-behavior: smooth;
 }
 
 body {
     font-family: var(--sans);
-    color: var(--ink);
-    background:
-        radial-gradient(circle at 1px 1px, rgba(0, 0, 0, 0.06) 1px, transparent 0) 0 0 / 22px 22px,
-        var(--bg);
+    background-color: var(--brand-white);
+    color: var(--brand-black);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+}
+
+::selection {
+    background-color: var(--brand-cyan);
+    color: var(--brand-black);
+}
+
+:focus-visible {
+    outline: 2px solid var(--brand-cyan);
+    outline-offset: 3px;
+}
+
+/* ==========================================================================
+   Sigaint Brand Wallpaper Surfaces (Subtle, Architectural)
+   ========================================================================== */
+
+.sigaint-wallpaper-dark {
+    background-color: var(--brand-black);
+    background-image:
+        linear-gradient(120deg, rgba(0, 0, 0, 0.94) 0%, rgba(0, 0, 0, 0.78) 55%, rgba(71, 129, 127, 0.16) 100%),
+        url('../assets/sigaint-pattern-dark.svg');
+    background-size: auto, 160px 134px;
+    background-repeat: no-repeat, repeat;
+}
+
+.sigaint-wallpaper-subtle {
+    background-color: var(--bg-dark-elev);
+    background-image: url('../assets/sigaint-pattern-dark.svg');
+    background-size: 168px 140px;
+    background-repeat: repeat;
+}
+
+/* ==========================================================================
+   Editorial Typography & Section Structure
+   ========================================================================== */
+
+.kicker {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--brand-teal);
+}
+
+.kicker-on-dark {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--brand-cyan);
+}
+
+.hero-heading {
+    font-size: clamp(2.5rem, 5.4vw, 4.4rem);
+    line-height: 1.04;
+    font-weight: 600;
+    letter-spacing: -0.03em;
 }
 
 .section-heading {
-    font-size: clamp(28px, 4vw, 40px);
-    line-height: 1.05;
+    font-size: clamp(1.85rem, 3.6vw, 2.85rem);
+    line-height: 1.1;
     font-weight: 600;
-    letter-spacing: -0.045em;
-}
-
-.nav-link {
-    transition: color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.nav-link:hover,
-.nav-link.active {
-    color: var(--ink);
-}
-
-.feature-card,
-.pricing-card {
-    background: var(--bg-elev);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-    transition: transform 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
-}
-
-.feature-card:hover {
-    transform: translateY(-2px);
-}
-
-.logo-svg {
-    transition: transform 0.3s ease;
-}
-
-.hero-bg,
-.page-hero {
-    background: transparent;
+    letter-spacing: -0.025em;
 }
 
 .stat-number {
     font-variant-numeric: tabular-nums;
 }
 
+/* ==========================================================================
+   Navigation (Thales-inspired Utility Bar + Main Bar)
+   ========================================================================== */
+
+.site-navbar {
+    background-color: rgba(0, 0, 0, 0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--rule-dark);
+}
+
+.nav-link {
+    position: relative;
+    color: #c8d0d8;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    transition: color 0.18s var(--ease);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--brand-white);
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -27px;
+    height: 2px;
+    background-color: var(--brand-cyan);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.22s var(--ease);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    transform: scaleX(1);
+}
+
+/* ==========================================================================
+   Buttons & Links (Sharp Architectural Rectangles — Zero Pills)
+   ========================================================================== */
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    background-color: var(--brand-cyan);
+    color: var(--brand-black);
+    font-weight: 600;
+    border-radius: 0;
+    border: 1px solid var(--brand-cyan);
+    transition: background-color 0.18s var(--ease), border-color 0.18s var(--ease), color 0.18s var(--ease);
+}
+
+.btn-primary:hover {
+    background-color: var(--brand-white);
+    border-color: var(--brand-white);
+    color: var(--brand-black);
+}
+
+.btn-secondary-dark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    background-color: transparent;
+    color: var(--brand-white);
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    font-weight: 500;
+    border-radius: 0;
+    transition: border-color 0.18s var(--ease), background-color 0.18s var(--ease), color 0.18s var(--ease);
+}
+
+.btn-secondary-dark:hover {
+    border-color: var(--brand-cyan);
+    color: var(--brand-cyan);
+}
+
+.btn-dark-solid {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    background-color: var(--brand-black);
+    color: var(--brand-white);
+    font-weight: 600;
+    border-radius: 0;
+    border: 1px solid var(--brand-black);
+    transition: background-color 0.18s var(--ease), border-color 0.18s var(--ease), color 0.18s var(--ease);
+}
+
+.btn-dark-solid:hover {
+    background-color: var(--brand-teal);
+    border-color: var(--brand-teal);
+    color: var(--brand-white);
+}
+
+.btn-outline-light {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    background-color: transparent;
+    color: var(--brand-black);
+    border: 1px solid var(--brand-black);
+    font-weight: 600;
+    border-radius: 0;
+    transition: background-color 0.18s var(--ease), color 0.18s var(--ease);
+}
+
+.btn-outline-light:hover {
+    background-color: var(--brand-black);
+    color: var(--brand-white);
+}
+
+.editorial-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    transition: color 0.18s var(--ease);
+}
+
+.editorial-link .arrow {
+    transition: transform 0.2s var(--ease);
+}
+
+.editorial-link:hover .arrow {
+    transform: translateX(4px);
+}
+
+/* ==========================================================================
+   Expertise Matrix & Editorial Panels
+   ========================================================================== */
+
+.expertise-item {
+    border-top: 2px solid var(--brand-black);
+    padding-top: 1.5rem;
+    transition: border-color 0.22s var(--ease);
+}
+
+.expertise-item:hover {
+    border-top-color: var(--brand-cyan);
+}
+
+.sigaint-card {
+    background-color: var(--bg-dark-elev);
+    border: 1px solid var(--rule-dark);
+    transition: border-color 0.22s var(--ease);
+}
+
+.sigaint-card:hover {
+    border-color: var(--brand-cyan);
+}
+
+/* ==========================================================================
+   Prose Sections (Subpages: About, Approach, Careers)
+   ========================================================================== */
+
+.prose-dark p {
+    color: var(--ink-light-muted);
+    line-height: 1.8;
+    margin-bottom: 1.15rem;
+    font-size: 1.035rem;
+}
+
+.prose-dark h3 {
+    color: var(--brand-white);
+    font-size: 1.35rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-top: 2.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.prose-dark ul {
+    list-style: none;
+    padding-left: 0;
+    color: #c5ced8;
+    line-height: 1.8;
+}
+
+.prose-dark li {
+    position: relative;
+    padding-left: 1.25rem;
+    margin-bottom: 0.55rem;
+}
+
+.prose-dark li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.72rem;
+    width: 6px;
+    height: 2px;
+    background-color: var(--brand-cyan);
+}
+
+.eyebrow-bar {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--brand-cyan);
+}
+
+.eyebrow-index {
+    color: var(--brand-slate);
+}
+
+.guideline-rule {
+    height: 1px;
+    background-color: var(--rule-dark);
+}
+
+/* ==========================================================================
+   Modal & Form Inputs
+   ========================================================================== */
+
 .modal {
-    animation: modalPopIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    animation: modalPopIn 0.2s var(--ease);
 }
 
 @keyframes modalPopIn {
     from {
         opacity: 0;
-        transform: scale(0.95) translateY(10px);
+        transform: translateY(8px);
     }
     to {
         opacity: 1;
-        transform: scale(1) translateY(0);
+        transform: translateY(0);
     }
 }
 
-.brand-button {
-    transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    font-weight: 600;
+.sigaint-input {
+    width: 100%;
+    background-color: #0b1015;
+    border: 1px solid rgba(103, 115, 129, 0.42);
+    border-radius: 0;
+    padding: 0.75rem 0.9rem;
+    font-size: 0.9rem;
+    color: var(--brand-white);
+    outline: none;
+    transition: border-color 0.18s var(--ease);
 }
 
-.brand-button:hover {
-    transform: translateY(-1px);
+.sigaint-input::placeholder {
+    color: #677381;
 }
 
-.sigaint-logo-text {
-    font-weight: 600;
-    letter-spacing: -0.04em;
-}
-
-.prose-section p {
-    color: var(--muted);
-    line-height: 1.75;
-    margin-bottom: 1rem;
-}
-
-.prose-section h3 {
-    font-size: 1.25rem;
-    font-weight: 600;
-    letter-spacing: -0.02em;
-    margin-top: 2rem;
-    margin-bottom: 0.75rem;
-}
-
-.prose-section ul {
-    list-style: disc;
-    padding-left: 1.25rem;
-    color: #4b5563;
-    line-height: 1.75;
-}
-
-.prose-section li {
-    margin-bottom: 0.5rem;
-}
-
-.article-card {
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.article-card:hover {
-    border-color: var(--ink);
-    box-shadow: 0 4px 12px rgb(0 0 0 / 0.04);
+.sigaint-input:focus {
+    border-color: var(--brand-cyan);
 }
 
 @media (prefers-reduced-motion: reduce) {

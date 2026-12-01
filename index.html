@@ -4,304 +4,371 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sigaint • Infrastructure &amp; Security Consulting</title>
-    <meta name="description" content="Infrastructure consulting for Australian enterprise organisations with data sovereignty and compliance requirements.">
+    <meta name="description" content="Australian infrastructure and security consultancy supporting government, critical infrastructure, and regulated enterprises.">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              bg: 'var(--bg)',
-              'bg-elev': 'var(--bg-elev)',
-              ink: 'var(--ink)',
-              'ink-2': 'var(--ink-2)',
-              muted: 'var(--muted)',
-              line: 'var(--line)',
-            }
-          }
-        }
-      }
-    </script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="css/site.css">
 </head>
-<body class="bg-[#f7f7f5] text-black antialiased" data-page="home">
-    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[300] focus:bg-black focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Skip to content</a>
+<body class="bg-white text-black antialiased" data-page="home">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[300] focus:bg-[#00C9C8] focus:text-black focus:px-4 focus:py-2 focus:font-semibold">Skip to content</a>
+
     <div id="site-nav"></div>
 
-    <header class="hero-bg border-b border-gray-200">
-        <div class="max-w-6xl mx-auto px-8 pt-20 pb-24">
-            <div class="max-w-4xl">
-                <div class="inline-flex items-center gap-x-2 px-3 py-1.5 rounded-full bg-white border border-gray-200 mb-8">
-                    <span class="w-2 h-2 bg-black rounded-full"></span>
-                    <span class="text-xs font-medium tracking-[0.14em] uppercase text-gray-500">Australian owned • Remote-first</span>
-                </div>
+    <!-- HERO: Full-Bleed Institutional Banner -->
+    <section class="sigaint-wallpaper-dark text-white relative overflow-hidden">
+        <!-- Subtle architectural brand mark in background -->
+        <div class="pointer-events-none select-none hidden lg:block absolute -right-24 top-1/2 -translate-y-1/2 opacity-[0.07]" aria-hidden="true">
+            <img src="assets/sigaint-icon.svg" alt="" class="w-[620px] h-auto invert">
+        </div>
 
-                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[0.95] tracking-[-0.055em] font-semibold mb-5">
-                    Secure infrastructure.<br>
-                    <span class="text-gray-500 font-medium">Australian expertise.</span>
+        <div class="max-w-7xl mx-auto px-6 lg:px-10 pt-20 pb-16 lg:pt-28 lg:pb-24 relative">
+            <div class="max-w-3xl">
+                <p class="kicker-on-dark mb-6">Australian Infrastructure &amp; Security Consultancy</p>
+
+                <h1 class="hero-heading text-white mb-7">
+                    Building sovereign infrastructure organisations can trust.
                 </h1>
 
-                <p class="max-w-[58ch] text-lg md:text-xl text-gray-600 tracking-tight mb-8">
-                    Infrastructure consulting for enterprise teams with data sovereignty and
-                    compliance requirements.
+                <p class="max-w-2xl text-lg sm:text-xl text-[#c4cdd6] leading-relaxed mb-10 font-light">
+                    Sigaint partners with Australian government, critical infrastructure operators, and regulated enterprises to architect, deliver, and assure resilient platforms under strict data sovereignty.
                 </p>
 
-                <div class="flex flex-col sm:flex-row items-start gap-4">
-                    <button type="button" data-action="consultation"
-                            class="brand-button px-7 py-3.5 text-base bg-black hover:bg-gray-800 text-white font-semibold rounded-full flex items-center gap-x-2.5">
-                        <span>Request Consultation</span>
-                        <i class="fa-solid fa-arrow-right text-sm"></i>
+                <div class="flex flex-wrap items-center gap-6">
+                    <button type="button" data-action="consultation" class="btn-primary px-8 py-4 text-sm uppercase tracking-[0.1em]">
+                        <span>Request a consultation</span>
                     </button>
 
-                    <a href="#features"
-                       class="brand-button px-7 py-3.5 text-base border border-gray-300 hover:border-gray-500 font-semibold rounded-full flex items-center gap-x-2 text-gray-700 hover:text-black transition-all">
-                        <span>View Capabilities</span>
+                    <a href="#capabilities" class="editorial-link text-sm uppercase tracking-[0.1em] text-white hover:text-[#00C9C8]">
+                        <span>Our fields of expertise</span>
+                        <span class="arrow" aria-hidden="true">→</span>
                     </a>
                 </div>
+            </div>
+        </div>
 
-                <div class="mt-12 flex items-center gap-x-8 text-sm">
-                    <div class="flex items-center gap-x-2 text-gray-600">
-                        <i class="fa-solid fa-check"></i>
-                        <span class="font-medium">Essential Eight maturity</span>
-                    </div>
-                    <div class="flex items-center gap-x-2 text-gray-600">
-                        <i class="fa-solid fa-check"></i>
-                        <span class="font-medium">Australian data residency</span>
-                    </div>
+        <!-- Bottom 3-Column Hero Anchor Strip -->
+        <div class="border-t border-white/15 bg-black/55">
+            <div class="max-w-7xl mx-auto px-6 lg:px-10">
+                <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-white/15">
+                    <a href="#capabilities" class="py-6 md:pr-8 group block">
+                        <div class="text-xs uppercase tracking-[0.14em] text-[#00C9C8] mb-1.5">Security Architecture</div>
+                        <div class="text-sm text-[#c4cdd6] group-hover:text-white transition-colors">
+                            Network segmentation, identity-first access, and ISM-aligned controls.
+                        </div>
+                    </a>
+                    <a href="#capabilities" class="py-6 md:px-8 group block">
+                        <div class="text-xs uppercase tracking-[0.14em] text-[#00C9C8] mb-1.5">Platform Engineering</div>
+                        <div class="text-sm text-[#c4cdd6] group-hover:text-white transition-colors">
+                            Container platforms, version-controlled delivery, and policy enforcement.
+                        </div>
+                    </a>
+                    <a href="#engagements" class="py-6 md:pl-8 group block">
+                        <div class="text-xs uppercase tracking-[0.14em] text-[#00C9C8] mb-1.5">Australian Sovereignty</div>
+                        <div class="text-sm text-[#c4cdd6] group-hover:text-white transition-colors">
+                            Essential Eight maturity, Australian data residency, and IRAP readiness.
+                        </div>
+                    </a>
                 </div>
             </div>
         </div>
-    </header>
+    </section>
 
     <main id="main">
-        <section id="features" class="max-w-6xl mx-auto px-8 pt-20 pb-16">
-            <div class="max-w-3xl mb-14">
-                <div class="uppercase tracking-[2px] text-xs font-bold text-gray-600 mb-3">CAPABILITIES</div>
-                <h2 class="section-heading">Infrastructure and security consulting</h2>
-                <p class="mt-4 text-lg text-gray-600">Design, implementation, and operational support across the infrastructure lifecycle, with a focus on security controls and Australian regulatory requirements.</p>
-            </div>
-
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-                <div class="feature-card bg-white border border-gray-200 rounded-2xl p-8 group">
-                    <div class="w-12 h-12 flex items-center justify-center rounded-2xl bg-black text-white mb-6 group-hover:bg-gray-800 group-hover:text-white transition-colors">
-                        <i class="fa-solid fa-shield-halved text-2xl"></i>
+        <!-- OUR FIELDS OF EXPERTISE (Crisp White Editorial Grid) -->
+        <section id="capabilities" class="bg-white text-black py-24 lg:py-28">
+            <span id="features" class="sr-only"></span>
+            <div class="max-w-7xl mx-auto px-6 lg:px-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-16">
+                    <div class="lg:col-span-7">
+                        <p class="kicker mb-4">Our fields of expertise</p>
+                        <h2 class="section-heading text-black">
+                            Engineering and assurance across the infrastructure lifecycle
+                        </h2>
                     </div>
-                    <h3 class="font-semibold text-2xl tracking-tight mb-3">Security Architecture</h3>
-                    <p class="text-gray-600 leading-relaxed">Design and implementation of network segmentation, identity-first security, and least-privilege access across hybrid and multi-cloud environments.</p>
-                    <div class="mt-6 text-xs font-mono text-gray-500">Network segmentation • Identity-aware access • Least-privilege controls</div>
-                </div>
-
-                <div class="feature-card bg-white border border-gray-200 rounded-2xl p-8 group">
-                    <div class="w-12 h-12 flex items-center justify-center rounded-2xl bg-black text-white mb-6 group-hover:bg-gray-800 group-hover:text-white transition-colors">
-                        <i class="fa-solid fa-cube text-2xl"></i>
-                    </div>
-                    <h3 class="font-semibold text-2xl tracking-tight mb-3">Platform Engineering</h3>
-                    <p class="text-gray-600 leading-relaxed">Platform engineering for containerised workloads, with version-controlled delivery, policy enforcement, and defined change management.</p>
-                    <div class="mt-6 text-xs font-mono text-gray-500">Container platforms • Cluster management • Delivery pipelines • Policy engines</div>
-                </div>
-
-                <div class="feature-card bg-white border border-gray-200 rounded-2xl p-8 group">
-                    <div class="w-12 h-12 flex items-center justify-center rounded-2xl bg-black text-white mb-6 group-hover:bg-gray-800 group-hover:text-white transition-colors">
-                        <i class="fa-solid fa-robot text-2xl"></i>
-                    </div>
-                    <h3 class="font-semibold text-2xl tracking-tight mb-3">Automation &amp; Delivery</h3>
-                    <p class="text-gray-600 leading-relaxed">Automation pipelines, infrastructure-as-code, and continuous compliance monitoring for environments that require documented change control and audit trails.</p>
-                    <div class="mt-6 text-xs font-mono text-gray-500">Configuration management • Infrastructure as code • Package management • CI/CD pipelines</div>
-                </div>
-
-                <div class="feature-card bg-white border border-gray-200 rounded-2xl p-8 group">
-                    <div class="w-12 h-12 flex items-center justify-center rounded-2xl bg-black text-white mb-6 group-hover:bg-gray-800 group-hover:text-white transition-colors">
-                        <i class="fa-solid fa-globe text-2xl"></i>
-                    </div>
-                    <h3 class="font-semibold text-2xl tracking-tight mb-3">Sovereign &amp; Compliant</h3>
-                    <p class="text-gray-600 leading-relaxed">Australian data residency and compliance advisory. ISM, Essential Eight, Privacy Act, and government cloud frameworks applied to architecture and operational design.</p>
-                    <div class="mt-6 text-xs font-mono text-gray-500">Data sovereignty • IRAP assessment support • ISM controls</div>
-                </div>
-
-                <div class="feature-card bg-white border border-gray-200 rounded-2xl p-8 group">
-                    <div class="w-12 h-12 flex items-center justify-center rounded-2xl bg-black text-white mb-6 group-hover:bg-gray-800 group-hover:text-white transition-colors">
-                        <i class="fa-solid fa-network-wired text-2xl"></i>
-                    </div>
-                    <h3 class="font-semibold text-2xl tracking-tight mb-3">Secure Networking</h3>
-                    <p class="text-gray-600 leading-relaxed">Service mesh, API gateway design, and encrypted multi-site connectivity for networks that require monitoring, fault tolerance, and defined security boundaries.</p>
-                    <div class="mt-6 text-xs font-mono text-gray-500">Overlay networks • Service mesh • Ingress controllers • Encrypted connectivity</div>
-                </div>
-
-                <div class="feature-card bg-white border border-gray-200 rounded-2xl p-8 group">
-                    <div class="w-12 h-12 flex items-center justify-center rounded-2xl bg-black text-white mb-6 group-hover:bg-gray-800 group-hover:text-white transition-colors">
-                        <i class="fa-solid fa-chart-line text-2xl"></i>
-                    </div>
-                    <h3 class="font-semibold text-2xl tracking-tight mb-3">Resilience &amp; Observability</h3>
-                    <p class="text-gray-600 leading-relaxed">Backup, disaster recovery, runtime security, and observability across the application and infrastructure stack.</p>
-                    <div class="mt-6 text-xs font-mono text-gray-500">Backup and recovery • Runtime security • eBPF tooling • Metrics and alerting</div>
-                </div>
-            </div>
-        </section>
-
-        <section id="proof" class="max-w-6xl mx-auto px-8 py-20">
-            <div class="max-w-5xl mx-auto">
-                <div class="mb-12">
-                    <div class="uppercase tracking-[2px] text-xs font-bold text-gray-600 mb-3">EXPERIENCE</div>
-                    <h2 class="section-heading">Selected engagement history</h2>
-                </div>
-
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-px bg-gray-100 mb-12">
-                    <div class="bg-white p-8 text-center">
-                        <div class="text-5xl font-bold tracking-tighter stat-number">8+</div>
-                        <div class="text-sm font-medium text-gray-500 mt-1">Years in practice</div>
-                    </div>
-                    <div class="bg-white p-8 text-center">
-                        <div class="text-5xl font-bold tracking-tighter stat-number">2</div>
-                        <div class="text-sm font-medium text-gray-500 mt-1">Delivery models</div>
-                    </div>
-                    <div class="bg-white p-8 text-center">
-                        <div class="text-2xl font-bold tracking-tighter mt-2">ISM</div>
-                        <div class="text-sm font-medium text-gray-500 mt-1">Essential Eight aligned</div>
-                    </div>
-                    <div class="bg-white p-8 text-center">
-                        <div class="text-2xl font-bold tracking-tighter mt-2">100%</div>
-                        <div class="text-sm font-medium text-gray-500 mt-1">Australian owned</div>
+                    <div class="lg:col-span-5">
+                        <p class="text-[#46505b] text-base leading-relaxed">
+                            From architecture review and threat modelling through to production platform delivery, we work alongside internal engineering teams to meet Australian regulatory and operational standards.
+                        </p>
                     </div>
                 </div>
 
-                <div class="bg-white border border-gray-200 rounded-2xl p-8 text-center">
-                    <div class="uppercase tracking-[2px] text-xs font-bold text-gray-500 mb-3">SECTORS</div>
-                    <p class="text-gray-600 text-lg leading-relaxed">Regulated industries, critical infrastructure, financial services, and government.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-14">
+                    <article class="expertise-item flex flex-col">
+                        <h3 class="text-xl font-semibold text-black mb-3">Security Architecture</h3>
+                        <p class="text-sm text-[#46505b] leading-relaxed flex-1">
+                            Design and implementation of network segmentation, identity-first security, and least-privilege access across hybrid and multi-cloud environments.
+                        </p>
+                        <p class="mt-5 pt-4 border-t border-black/10 text-xs text-[#677381]">
+                            Network segmentation · Identity-aware access · Least-privilege controls
+                        </p>
+                    </article>
+
+                    <article class="expertise-item flex flex-col">
+                        <h3 class="text-xl font-semibold text-black mb-3">Platform Engineering</h3>
+                        <p class="text-sm text-[#46505b] leading-relaxed flex-1">
+                            Platform engineering for containerised workloads, with version-controlled delivery, policy enforcement, and defined change management.
+                        </p>
+                        <p class="mt-5 pt-4 border-t border-black/10 text-xs text-[#677381]">
+                            Container platforms · Cluster management · Delivery pipelines · Policy engines
+                        </p>
+                    </article>
+
+                    <article class="expertise-item flex flex-col">
+                        <h3 class="text-xl font-semibold text-black mb-3">Automation &amp; Delivery</h3>
+                        <p class="text-sm text-[#46505b] leading-relaxed flex-1">
+                            Automation pipelines, infrastructure-as-code, and continuous compliance monitoring for environments that require documented change control and audit trails.
+                        </p>
+                        <p class="mt-5 pt-4 border-t border-black/10 text-xs text-[#677381]">
+                            Configuration management · Infrastructure as code · CI/CD pipelines
+                        </p>
+                    </article>
+
+                    <article class="expertise-item flex flex-col">
+                        <h3 class="text-xl font-semibold text-black mb-3">Sovereign &amp; Compliant</h3>
+                        <p class="text-sm text-[#46505b] leading-relaxed flex-1">
+                            Australian data residency and compliance advisory. ISM, Essential Eight, Privacy Act, and government cloud frameworks applied to architecture and operational design.
+                        </p>
+                        <p class="mt-5 pt-4 border-t border-black/10 text-xs text-[#677381]">
+                            Data sovereignty · IRAP assessment support · ISM controls
+                        </p>
+                    </article>
+
+                    <article class="expertise-item flex flex-col">
+                        <h3 class="text-xl font-semibold text-black mb-3">Secure Networking</h3>
+                        <p class="text-sm text-[#46505b] leading-relaxed flex-1">
+                            Service mesh, API gateway design, and encrypted multi-site connectivity for networks that require monitoring, fault tolerance, and defined security boundaries.
+                        </p>
+                        <p class="mt-5 pt-4 border-t border-black/10 text-xs text-[#677381]">
+                            Overlay networks · Service mesh · Ingress controllers · Encrypted connectivity
+                        </p>
+                    </article>
+
+                    <article class="expertise-item flex flex-col">
+                        <h3 class="text-xl font-semibold text-black mb-3">Resilience &amp; Observability</h3>
+                        <p class="text-sm text-[#46505b] leading-relaxed flex-1">
+                            Backup, disaster recovery, runtime security, and observability across the application and infrastructure stack.
+                        </p>
+                        <p class="mt-5 pt-4 border-t border-black/10 text-xs text-[#677381]">
+                            Backup and recovery · Runtime security · eBPF tooling · Metrics and alerting
+                        </p>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <section id="products" class="max-w-6xl mx-auto px-8 py-20">
-            <div class="max-w-3xl mb-14">
-                <div class="uppercase tracking-[2px] text-xs font-bold text-gray-600 mb-3">THINGS WE'VE MADE</div>
-                <h2 class="section-heading">Tools we build and maintain</h2>
-            </div>
-
-            <a href="https://corvus.sigaint.au" target="_blank" rel="noopener"
-               class="feature-card bg-white border border-gray-200 rounded-2xl p-8 flex flex-col md:flex-row gap-8 items-start group">
-                <div class="w-20 h-20 shrink-0 flex items-center justify-center rounded-2xl bg-black p-4 group-hover:bg-gray-800 transition-colors">
-                    <img src="assets/corvus-logo-white.svg" alt="Corvus" class="w-full h-full">
-                </div>
-                <div class="flex-1">
-                    <div class="flex items-center gap-x-3 mb-3">
-                        <h3 class="font-semibold text-2xl tracking-tight">Corvus</h3>
-                        <span class="text-xs font-mono text-gray-500">Self-hosted secret management</span>
+        <!-- SECTORS & KEY FIGURES (Dark Institutional Band) -->
+        <section id="experience" class="sigaint-wallpaper-dark text-white py-24 lg:py-28 border-y border-white/10">
+            <span id="proof" class="sr-only"></span>
+            <div class="max-w-7xl mx-auto px-6 lg:px-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-14 items-start">
+                    <div class="lg:col-span-5">
+                        <p class="kicker-on-dark mb-4">Experience &amp; Assurance</p>
+                        <h2 class="section-heading text-white mb-6">
+                            Built for regulated, high-assurance environments.
+                        </h2>
+                        <p class="text-[#b3bdc7] text-base leading-relaxed mb-8">
+                            We operate as an extension of client engineering and security teams. Every engagement is scoped upfront, documented for auditability, and handed over cleanly so your team retains full operational ownership.
+                        </p>
+                        <a href="approach.html" class="editorial-link text-sm uppercase tracking-[0.1em] text-[#00C9C8] hover:text-white">
+                            <span>Read our delivery methodology</span>
+                            <span class="arrow" aria-hidden="true">→</span>
+                        </a>
                     </div>
-                    <p class="text-gray-600 leading-relaxed mb-4">
-                        One place for credentials, certificates, and configuration. People work in the browser, services pull what they need, access is checked in the database, and every reveal is recorded. Encrypted at rest, self-hosted on Compose or Kubernetes, open source under AGPL-3.0.
+
+                    <div class="lg:col-span-7">
+                        <div class="grid grid-cols-2 border-t border-l border-white/15">
+                            <div class="p-8 sm:p-10 border-r border-b border-white/15 bg-black/50">
+                                <div class="text-4xl sm:text-5xl font-semibold text-white stat-number">8+</div>
+                                <div class="text-sm text-[#9aa5b1] mt-2">Years in practice</div>
+                            </div>
+                            <div class="p-8 sm:p-10 border-r border-b border-white/15 bg-black/50">
+                                <div class="text-4xl sm:text-5xl font-semibold text-[#00C9C8] stat-number">100%</div>
+                                <div class="text-sm text-[#9aa5b1] mt-2">Australian owned</div>
+                            </div>
+                            <div class="p-8 sm:p-10 border-r border-b border-white/15 bg-black/50">
+                                <div class="text-3xl sm:text-4xl font-semibold text-white pt-1">ISM &amp; E8</div>
+                                <div class="text-sm text-[#9aa5b1] mt-3">Aligned to Australian frameworks</div>
+                            </div>
+                            <div class="p-8 sm:p-10 border-r border-b border-white/15 bg-black/50">
+                                <div class="text-4xl sm:text-5xl font-semibold text-white stat-number">2</div>
+                                <div class="text-sm text-[#9aa5b1] mt-2">Structured delivery models</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sectors Strip -->
+                <div class="mt-16 pt-10 border-t border-white/15">
+                    <div class="text-xs font-semibold uppercase tracking-[0.14em] text-[#677381] mb-6">Sectors we serve</div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-base font-medium text-white">
+                        <div class="border-l-2 border-[#47817F] pl-4">Government</div>
+                        <div class="border-l-2 border-[#47817F] pl-4">Critical Infrastructure</div>
+                        <div class="border-l-2 border-[#47817F] pl-4">Financial Services</div>
+                        <div class="border-l-2 border-[#47817F] pl-4">Regulated Industries</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENGINEERING & OPEN-SOURCE TECHNOLOGY (Editorial Split) -->
+        <section id="products" class="bg-[#f5f7f8] text-black py-24 lg:py-28 border-b border-black/10">
+            <div class="max-w-7xl mx-auto px-6 lg:px-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-0 border border-black/12 bg-white">
+                    <div class="lg:col-span-5 sigaint-wallpaper-dark p-12 lg:p-16 flex flex-col justify-between min-h-[280px]">
+                        <div class="text-xs font-semibold uppercase tracking-[0.14em] text-[#00C9C8]">
+                            In-House Engineering
+                        </div>
+                        <div class="my-10 flex items-center justify-center">
+                            <img src="assets/corvus-logo-white.svg" alt="Corvus" class="w-28 h-28">
+                        </div>
+                        <div class="text-xs text-[#9aa5b1] tracking-wide">
+                            Open source · AGPL-3.0 · Self-hosted
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 p-10 sm:p-14 lg:p-16 flex flex-col justify-center">
+                        <p class="kicker mb-3">Tools we build and maintain</p>
+                        <h2 class="section-heading text-black mb-5">Corvus</h2>
+                        <p class="text-base text-[#46505b] leading-relaxed mb-4">
+                            Self-hosted secret management for credentials, certificates, and configuration. People work in the browser, services pull what they need, access is checked in the database, and every reveal is recorded.
+                        </p>
+                        <p class="text-sm text-[#677381] leading-relaxed mb-8">
+                            Encrypted at rest, self-hosted on Docker Compose or Kubernetes, and published open source under AGPL-3.0.
+                        </p>
+                        <div>
+                            <a href="https://corvus.sigaint.au" target="_blank" rel="noopener"
+                               class="editorial-link text-sm uppercase tracking-[0.1em] text-black hover:text-[#47817F]">
+                                <span>Visit corvus.sigaint.au</span>
+                                <span class="arrow" aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENGAGEMENT MODELS (Structured Institutional Matrix) -->
+        <section id="engagements" class="bg-white text-black py-24 lg:py-28">
+            <span id="pricing" class="sr-only"></span>
+            <div class="max-w-7xl mx-auto px-6 lg:px-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-16">
+                    <div class="lg:col-span-7">
+                        <p class="kicker mb-4">Engagement models</p>
+                        <h2 class="section-heading text-black">Defined scope and deliverables</h2>
+                    </div>
+                    <div class="lg:col-span-5">
+                        <p class="text-[#46505b] text-base leading-relaxed">
+                            Fixed-price engagements and structured retainers with documented outcomes. Scope and pricing are agreed before work commences.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 border-t border-l border-black/15">
+                    <!-- Discovery -->
+                    <div class="border-r border-b border-black/15 flex flex-col">
+                        <div class="p-8 sm:p-9 border-b border-black/10 bg-[#f5f7f8]">
+                            <div class="text-xs font-semibold uppercase tracking-[0.14em] text-[#47817F] mb-3">Discovery</div>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-4xl font-semibold tracking-tight text-black stat-number">$4,950</span>
+                                <span class="text-xs uppercase tracking-wider text-[#677381]">AUD</span>
+                            </div>
+                            <div class="text-xs text-[#677381] mt-2">One-time · 2–3 weeks</div>
+                        </div>
+
+                        <div class="p-8 sm:p-9 flex-1 flex flex-col">
+                            <ul class="space-y-3 text-sm text-[#313a43] flex-1">
+                                <li class="flex gap-3"><span class="text-[#47817F]" aria-hidden="true">—</span><span>Comprehensive infrastructure &amp; security audit</span></li>
+                                <li class="flex gap-3"><span class="text-[#47817F]" aria-hidden="true">—</span><span>Threat model &amp; risk assessment</span></li>
+                                <li class="flex gap-3"><span class="text-[#47817F]" aria-hidden="true">—</span><span>Architecture recommendations report</span></li>
+                                <li class="flex gap-3"><span class="text-[#47817F]" aria-hidden="true">—</span><span>2-day onsite or virtual workshop</span></li>
+                                <li class="flex gap-3"><span class="text-[#47817F]" aria-hidden="true">—</span><span>Prioritised 90-day roadmap</span></li>
+                            </ul>
+                            <button type="button" data-action="consultation" class="btn-outline-light mt-9 w-full py-3.5 px-5 text-xs uppercase tracking-[0.12em]">
+                                <span>Enquire</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Transformation -->
+                    <div class="border-r border-b border-black/15 flex flex-col">
+                        <div class="p-8 sm:p-9 border-b border-white/15 bg-black text-white border-t-2 border-t-[#00C9C8]">
+                            <div class="text-xs font-semibold uppercase tracking-[0.14em] text-[#00C9C8] mb-3">Transformation</div>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-4xl font-semibold tracking-tight text-white stat-number">$24,500</span>
+                                <span class="text-xs uppercase tracking-wider text-[#9aa5b1]">AUD</span>
+                            </div>
+                            <div class="text-xs text-[#9aa5b1] mt-2">Project-based · 8–14 weeks</div>
+                        </div>
+
+                        <div class="p-8 sm:p-9 flex-1 flex flex-col">
+                            <ul class="space-y-3 text-sm text-[#313a43] flex-1">
+                                <li class="flex gap-3"><span class="text-[#00C9C8]" aria-hidden="true">—</span><span>Everything in Discovery</span></li>
+                                <li class="flex gap-3"><span class="text-[#00C9C8]" aria-hidden="true">—</span><span>Full platform design &amp; implementation</span></li>
+                                <li class="flex gap-3"><span class="text-[#00C9C8]" aria-hidden="true">—</span><span>Production delivery pipelines &amp; policy gates</span></li>
+                                <li class="flex gap-3"><span class="text-[#00C9C8]" aria-hidden="true">—</span><span>Network segmentation &amp; identity layer</span></li>
+                                <li class="flex gap-3"><span class="text-[#00C9C8]" aria-hidden="true">—</span><span>Team training &amp; documentation handover</span></li>
+                                <li class="flex gap-3"><span class="text-[#00C9C8]" aria-hidden="true">—</span><span>30-day post-implementation support included</span></li>
+                            </ul>
+                            <button type="button" data-action="consultation" class="btn-dark-solid mt-9 w-full py-3.5 px-5 text-xs uppercase tracking-[0.12em]">
+                                <span>Request scope</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Partnership -->
+                    <div class="border-r border-b border-black/15 flex flex-col">
+                        <div class="p-8 sm:p-9 border-b border-black/10 bg-[#f5f7f8]">
+                            <div class="text-xs font-semibold uppercase tracking-[0.14em] text-[#47817F] mb-3">Partnership</div>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-4xl font-semibold tracking-tight text-black stat-number">$8,500</span>
+                                <span class="text-xs uppercase tracking-wider text-[#677381]">AUD / mo</span>
+                            </div>
+                            <div class="text-xs text-[#677381] mt-2">Retainer · Minimum 6 months</div>
+                        </div>
+
+                        <div class="p-8 sm:p-9 flex-1 flex flex-col">
+                            <ul class="space-y-3 text-sm text-[#313a43] flex-1">
+                                <li class="flex gap-3"><span class="text-[#47817F]" aria-hidden="true">—</span><span>Dedicated consultant access</span></li>
+                                <li class="flex gap-3"><span class="text-[#47817F]" aria-hidden="true">—</span><span>Priority incident response (4hr)</span></li>
+                                <li class="flex gap-3"><span class="text-[#47817F]" aria-hidden="true">—</span><span>Quarterly architecture reviews</span></li>
+                                <li class="flex gap-3"><span class="text-[#47817F]" aria-hidden="true">—</span><span>Continuous optimisation &amp; upgrades</span></li>
+                                <li class="flex gap-3"><span class="text-[#47817F]" aria-hidden="true">—</span><span>Platform health dashboards</span></li>
+                                <li class="flex gap-3"><span class="text-[#47817F]" aria-hidden="true">—</span><span>Flexible scope adjustments</span></li>
+                            </ul>
+                            <button type="button" data-action="consultation" class="btn-outline-light mt-9 w-full py-3.5 px-5 text-xs uppercase tracking-[0.12em]">
+                                <span>Discuss retainer</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-10 text-sm text-[#46505b]">
+                    Custom enterprise programmes and multi-year agreements are available on request.
+                    <button type="button" data-action="consultation" class="text-black hover:text-[#47817F] underline underline-offset-4 font-semibold ml-1 transition-colors">
+                        Contact us
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLOSING INSTITUTIONAL CTA -->
+        <section class="bg-[#080b0e] text-white border-t border-white/15 py-20">
+            <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+                <div class="max-w-xl">
+                    <p class="kicker-on-dark mb-3">Consultation</p>
+                    <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-white mb-3">
+                        Discuss your infrastructure requirements
+                    </h2>
+                    <p class="text-[#9aa5b1] text-base leading-relaxed">
+                        Speak directly with our consultants to review your current environment, compliance obligations, and delivery constraints.
                     </p>
-                    <div class="flex items-center gap-x-6 text-sm">
-                        <span class="inline-flex items-center gap-x-2 text-gray-700 group-hover:text-black transition-colors font-medium">
-                            Get started
-                            <i class="fa-solid fa-arrow-right text-sm"></i>
-                        </span>
-                        <span class="text-xs font-mono text-gray-500">corvus.sigaint.au</span>
-                    </div>
                 </div>
-            </a>
-        </section>
-
-        <section id="pricing" class="bg-white border-y border-gray-200 py-20">
-            <div class="max-w-6xl mx-auto px-8">
-                <div class="max-w-3xl mb-14">
-                    <div class="uppercase tracking-[2px] text-xs font-bold text-gray-500 mb-3">ENGAGEMENT MODELS</div>
-                    <h2 class="section-heading">Defined scope and deliverables</h2>
-                    <p class="mt-4 text-lg text-gray-600">Fixed-price engagements with documented outcomes. Scope and pricing are agreed before work commences.</p>
-                </div>
-
-                <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
-                    <div class="pricing-card bg-white border border-gray-200 rounded-2xl p-8 flex flex-col">
-                        <div>
-                            <div class="text-sm font-semibold text-gray-500 tracking-widest">DISCOVERY</div>
-                            <div class="mt-4 flex items-baseline">
-                                <span class="text-5xl font-bold tracking-tighter">$4,950</span>
-                                <span class="text-gray-500 ml-2">AUD</span>
-                            </div>
-                            <div class="text-sm text-gray-500 mt-1">One-time • 2-3 weeks</div>
-                        </div>
-                        <div class="my-8 border-t border-gray-200"></div>
-                        <ul class="space-y-3.5 text-sm flex-1">
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Comprehensive infrastructure &amp; security audit</span></li>
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Threat model &amp; risk assessment</span></li>
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Architecture recommendations report</span></li>
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>2-day onsite/virtual workshop</span></li>
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Prioritised 90-day roadmap</span></li>
-                        </ul>
-                        <button type="button" data-action="consultation"
-                                class="mt-8 w-full py-3.5 text-sm font-semibold border border-gray-300 hover:bg-gray-50 rounded-full transition-colors">
-                            Enquire
-                        </button>
-                    </div>
-
-                    <div class="pricing-card bg-white border border-gray-200 rounded-2xl p-8 flex flex-col">
-                        <div>
-                            <div class="text-sm font-semibold text-gray-500 tracking-widest">TRANSFORMATION</div>
-                            <div class="mt-4 flex items-baseline">
-                                <span class="text-5xl font-bold tracking-tighter">$24,500</span>
-                                <span class="text-gray-500 ml-2">AUD</span>
-                            </div>
-                            <div class="text-sm text-gray-500 mt-1">Project-based • 8-14 weeks</div>
-                        </div>
-                        <div class="my-8 border-t border-gray-200"></div>
-                        <ul class="space-y-3.5 text-sm flex-1">
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Everything in Discovery</span></li>
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Full platform design &amp; implementation</span></li>
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Production delivery pipelines + policy gates</span></li>
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Network segmentation &amp; identity layer</span></li>
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Team training &amp; documentation handover</span></li>
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>30-day post-implementation support included</span></li>
-                        </ul>
-                        <button type="button" data-action="consultation"
-                                class="mt-8 w-full py-3.5 text-sm font-semibold border border-gray-300 hover:bg-gray-50 rounded-full transition-colors">
-                            Request Scope
-                        </button>
-                    </div>
-
-                    <div class="pricing-card bg-white border border-gray-200 rounded-2xl p-8 flex flex-col">
-                        <div>
-                            <div class="text-sm font-semibold text-gray-500 tracking-widest">PARTNERSHIP</div>
-                            <div class="mt-4 flex items-baseline">
-                                <span class="text-5xl font-bold tracking-tighter">$8,500</span>
-                                <span class="text-gray-500 ml-2">AUD / mo</span>
-                            </div>
-                            <div class="text-sm text-gray-500 mt-1">Retainer • Minimum 6 months</div>
-                        </div>
-                        <div class="my-8 border-t border-gray-200"></div>
-                        <ul class="space-y-3.5 text-sm flex-1">
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Dedicated consultant access</span></li>
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Priority incident response (4hr)</span></li>
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Quarterly architecture reviews</span></li>
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Continuous optimisation &amp; upgrades</span></li>
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Platform health dashboards</span></li>
-                            <li class="flex gap-x-3"><i class="fa-solid fa-check text-gray-500 mt-1"></i> <span>Flexible scope adjustments</span></li>
-                        </ul>
-                        <button type="button" data-action="consultation"
-                                class="mt-8 w-full py-3.5 text-sm font-semibold border border-gray-300 hover:bg-gray-50 rounded-full transition-colors">
-                            Discuss Retainer
-                        </button>
-                    </div>
-                </div>
-
-                <div class="text-center mt-10 text-sm text-gray-500">
-                    Custom enterprise programmes and multi-year agreements available.
-                    <button type="button" data-action="consultation" class="text-black hover:underline font-medium">Contact us →</button>
-                </div>
-            </div>
-        </section>
-
-<div class="max-w-6xl mx-auto px-8 py-20">
-            <div class="bg-black text-white rounded-2xl px-10 py-12 flex flex-col md:flex-row items-center justify-between gap-8">
-                <div>
-                    <h3 class="text-3xl font-semibold tracking-tight mb-2">Discuss your infrastructure requirements</h3>
-                    <p class="text-white/70 max-w-md">Contact us to review your current environment, compliance obligations, and delivery constraints.</p>
-                </div>
-                <button type="button" data-action="consultation"
-                        class="brand-button inline-flex items-center px-7 py-3.5 bg-white text-black font-semibold rounded-full text-base transition-all active:scale-[0.985]">
-                    Request Consultation
+                <button type="button" data-action="consultation" class="btn-primary px-8 py-4 text-sm uppercase tracking-[0.1em] shrink-0">
+                    <span>Request a consultation</span>
                 </button>
             </div>
-        </div>
+        </section>
     </main>
 
     <div id="site-footer"></div>

@@ -1,37 +1,51 @@
-<nav class="sticky top-0 z-50 bg-[#f7f7f5]/85 backdrop-blur-lg border-b border-gray-200">
-    <div class="max-w-6xl mx-auto">
-        <div class="px-8 py-4 flex items-center justify-between">
-            <a href="index.html" class="flex items-center gap-x-3">
-                <div class="flex items-center justify-center w-10 h-10">
-                    <svg width="40" height="40" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg" aria-hidden="true">
-                        <path d="M6 22C6 22 12 8 22 8C32 8 38 22 38 22C38 22 32 36 22 36C12 36 6 22 6 22Z"
-                              stroke="#000000" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-                        <circle cx="22" cy="22" r="7" fill="#000000"/>
-                        <circle cx="24" cy="20" r="2.5" fill="#FFFFFF"/>
-                        <path d="M6 22H2" stroke="#000000" stroke-width="4.5" stroke-linecap="round"/>
-                        <path d="M38 22H42" stroke="#000000" stroke-width="4.5" stroke-linecap="round"/>
-                    </svg>
-                </div>
-                <span class="sigaint-logo-text text-2xl tracking-tighter">Sigaint</span>
-            </a>
-
-            <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
-                <a href="index.html#features" class="nav-link text-gray-700 hover:text-black">Capabilities</a>
-                <a href="index.html#proof" class="nav-link text-gray-700 hover:text-black">Experience</a>
-                <a href="index.html#pricing" class="nav-link text-gray-700 hover:text-black">Engagements</a>
-                <a href="about.html" data-nav-page="about" class="nav-link text-gray-700 hover:text-black">About</a>
+<header class="sticky top-0 z-50">
+    <!-- Institutional Utility Bar -->
+    <div class="hidden md:block bg-[#080b0e] border-b border-white/10 text-xs text-[#9aa5b1]">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10 h-9 flex items-center justify-between">
+            <div class="flex items-center gap-6">
+                <span>Australia</span>
+                <span class="text-white/20">|</span>
+                <span>Australian Owned &amp; Operated</span>
             </div>
-
-            <div class="flex items-center gap-x-4">
-                <button class="md:hidden w-12 h-12 flex items-center justify-center text-gray-600 hover:text-black" id="mobile-menu-btn" aria-label="Open menu">
-                    <i class="fa-solid fa-bars text-xl"></i>
-                </button>
-
-                <button type="button" data-action="consultation"
-                        class="hidden md:block px-5 py-2.5 text-sm font-semibold bg-black text-white rounded-full hover:bg-gray-800 transition-all active:scale-[0.985]">
-                    Book Consultation
-                </button>
+            <div class="flex items-center gap-6">
+                <a href="careers.html" class="hover:text-white transition-colors">Careers</a>
+                <a href="https://corvus.sigaint.au" target="_blank" rel="noopener" class="hover:text-white transition-colors">Corvus</a>
+                <a href="https://github.com/sigaint-au" target="_blank" rel="noopener" class="hover:text-white transition-colors">GitHub</a>
+                <a href="mailto:hello@sigaint.au" class="hover:text-white transition-colors">hello@sigaint.au</a>
             </div>
         </div>
     </div>
-</nav>
+
+    <!-- Primary Brand Navigation -->
+    <nav class="site-navbar">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+            <div class="h-20 flex items-center justify-between gap-8">
+                <a href="index.html" class="flex items-center shrink-0" aria-label="Sigaint home">
+                    <img src="assets/sigaint-logo-white.svg" alt="Sigaint" class="h-8 sm:h-9 w-auto">
+                </a>
+
+                <div class="hidden md:flex items-center gap-x-9">
+                    <a href="index.html#capabilities" class="nav-link">Expertise</a>
+                    <a href="index.html#experience" class="nav-link">Sectors</a>
+                    <a href="index.html#products" class="nav-link">Technology</a>
+                    <a href="index.html#engagements" class="nav-link">Engagements</a>
+                    <a href="about.html" data-nav-page="about" class="nav-link">About</a>
+                    <a href="approach.html" data-nav-page="approach" class="nav-link">Approach</a>
+                </div>
+
+                <div class="flex items-center gap-x-3">
+                    <button type="button" data-action="consultation"
+                            class="hidden md:inline-flex btn-primary px-6 py-2.5 text-sm">
+                        <span>Contact us</span>
+                    </button>
+
+                    <button type="button" id="mobile-menu-btn"
+                            class="md:hidden w-11 h-11 flex items-center justify-center text-[#c8d0d8] hover:text-white border border-white/20 transition-colors"
+                            aria-label="Open menu">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>

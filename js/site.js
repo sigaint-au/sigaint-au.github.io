@@ -9,7 +9,7 @@
         const page = document.body.dataset.page;
         if (page === 'home') return true;
         const path = window.location.pathname;
-        return path.endsWith('/') || path.endsWith('/index.html') || path.endsWith('');
+        return path.endsWith('/') || path.endsWith('/index.html') || path === '';
     }
 
     function homeLink(hash) {
@@ -21,51 +21,80 @@
         if (!mobileBtn) return;
 
         mobileBtn.addEventListener('click', () => {
+            if (document.getElementById('mobile-nav-drawer')) return;
+
             const nav = document.createElement('div');
-            nav.className = 'fixed inset-0 z-[200] bg-[#f7f7f5] md:hidden';
+            nav.id = 'mobile-nav-drawer';
+            nav.className = 'fixed inset-0 z-[200] sigaint-wallpaper-dark md:hidden flex flex-col';
+            nav.setAttribute('role', 'dialog');
+            nav.setAttribute('aria-modal', 'true');
+            nav.setAttribute('aria-label', 'Mobile navigation');
             nav.innerHTML = `
-                <div class="p-8">
-                    <div class="flex justify-between items-center mb-10">
-                        <a href="index.html" class="flex items-center gap-x-3">
-                            <svg width="36" height="36" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M6 22C6 22 12 8 22 8C32 8 38 22 38 22C38 22 32 36 22 36C12 36 6 22 6 22Z" stroke="#0a0a0a" stroke-width="4.5" stroke-linejoin="round"/>
-                                <circle cx="22" cy="22" r="6" fill="#0a0a0a"/>
-                                <path d="M6 22H2" stroke="#0a0a0a" stroke-width="4" stroke-linecap="round"/>
-                                <path d="M38 22H42" stroke="#0a0a0a" stroke-width="4" stroke-linecap="round"/>
-                            </svg>
-                            <span class="text-black text-3xl font-semibold tracking-tighter">Sigaint</span>
+                <div class="px-6 py-5 border-b border-[#677381]/30 flex items-center justify-between bg-black/80 backdrop-blur-md">
+                    <a href="index.html" class="flex items-center">
+                        <img src="assets/sigaint-logo-white.svg" alt="Sigaint" class="h-8 w-auto">
+                    </a>
+                    <button type="button" data-action="close-drawer" class="w-11 h-11 flex items-center justify-center text-[#9aa5b1] hover:text-white border border-[#677381]/30 rounded-md text-2xl leading-none" aria-label="Close menu">&times;</button>
+                </div>
+
+                <div class="flex-1 px-6 py-10 flex flex-col justify-between overflow-y-auto">
+                    <div class="flex flex-col divide-y divide-[#677381]/20">
+                        <a href="${homeLink('#capabilities')}" class="py-4 flex items-center justify-between text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">
+                            <span>Capabilities</span>
+                            <span class="font-mono-tech text-xs text-[#677381]">01</span>
                         </a>
-                        <button class="text-black text-4xl leading-none" aria-label="Close menu">&times;</button>
+                        <a href="${homeLink('#experience')}" class="py-4 flex items-center justify-between text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">
+                            <span>Experience</span>
+                            <span class="font-mono-tech text-xs text-[#677381]">02</span>
+                        </a>
+                        <a href="${homeLink('#engagements')}" class="py-4 flex items-center justify-between text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">
+                            <span>Engagements</span>
+                            <span class="font-mono-tech text-xs text-[#677381]">04</span>
+                        </a>
+                        <a href="about.html" class="py-4 flex items-center justify-between text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">
+                            <span>About</span>
+                            <span class="font-mono-tech text-xs text-[#677381]">05</span>
+                        </a>
+                        <a href="approach.html" class="py-4 flex items-center justify-between text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">
+                            <span>Our Approach</span>
+                            <span class="font-mono-tech text-xs text-[#677381]">06</span>
+                        </a>
+                        <a href="careers.html" class="py-4 flex items-center justify-between text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">
+                            <span>Careers</span>
+                            <span class="font-mono-tech text-xs text-[#677381]">07</span>
+                        </a>
                     </div>
 
-                    <div class="flex flex-col gap-y-6 text-xl text-black font-medium">
-                        <a href="${homeLink('#features')}" class="py-1">Capabilities</a>
-                        <a href="${homeLink('#proof')}" class="py-1">Experience</a>
-                        <a href="${homeLink('#pricing')}" class="py-1">Engagements</a>
-                        <a href="about.html" class="py-1">About</a>
-                        <a href="approach.html" class="py-1">Our Approach</a>
-                    </div>
-
-                    <div class="pt-10">
+                    <div class="pt-8 space-y-4">
                         <button type="button" data-action="consultation"
-                                class="w-full py-4 bg-black text-white font-semibold rounded-full text-lg">
-                            Book Consultation
+                                class="btn-primary w-full py-4 px-6 text-base">
+                            <span>Request Consultation</span>
+                            <i class="fa-solid fa-arrow-right text-sm"></i>
                         </button>
+                        <p class="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#677381] text-center">
+                            Australian Owned • Remote-First
+                        </p>
                     </div>
                 </div>
             `;
 
             document.body.appendChild(nav);
+            document.body.style.overflow = 'hidden';
 
-            nav.querySelector('button').addEventListener('click', () => nav.remove());
+            const closeDrawer = () => {
+                nav.remove();
+                document.body.style.overflow = '';
+            };
+
+            nav.querySelector('[data-action="close-drawer"]').addEventListener('click', closeDrawer);
 
             nav.querySelector('[data-action="consultation"]').addEventListener('click', () => {
-                nav.remove();
+                closeDrawer();
                 showContactModal();
             });
 
             nav.querySelectorAll('a').forEach(link => {
-                link.addEventListener('click', () => nav.remove());
+                link.addEventListener('click', closeDrawer);
             });
         });
     }
@@ -78,6 +107,7 @@
 
         contactModal.classList.remove('hidden');
         contactModal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
 
         focusTrapHandler = (e) => {
             if (e.key !== 'Tab') return;
@@ -102,13 +132,14 @@
         setTimeout(() => {
             const firstInput = document.getElementById('full-name');
             if (firstInput) firstInput.focus();
-        }, 300);
+        }, 180);
     }
 
     function hideContactModal() {
         if (contactModal) {
             contactModal.classList.remove('flex');
             contactModal.classList.add('hidden');
+            document.body.style.overflow = '';
             if (focusTrapHandler) {
                 contactModal.removeEventListener('keydown', focusTrapHandler);
                 focusTrapHandler = null;
@@ -175,24 +206,26 @@
             btn.addEventListener('click', showContactModal);
         });
 
-        const closeBtn = modal.querySelector('[data-action="close-modal"]');
-        if (closeBtn) {
+        modal.querySelectorAll('[data-action="close-modal"]').forEach(closeBtn => {
             closeBtn.addEventListener('click', hideContactModal);
-        }
+        });
     }
 
     function setupKeyboardControls() {
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
-                const activeModals = document.querySelectorAll('.fixed.inset-0:not(.hidden)');
-                if (activeModals.length > 0) {
-                    const topModal = activeModals[activeModals.length - 1];
-                    topModal.classList.add('hidden');
-                    topModal.classList.remove('flex');
+                const drawer = document.getElementById('mobile-nav-drawer');
+                if (drawer) {
+                    drawer.remove();
+                    document.body.style.overflow = '';
+                    return;
+                }
+                if (contactModal && !contactModal.classList.contains('hidden')) {
+                    hideContactModal();
                 }
             }
 
-            if (e.key === '/' && document.activeElement.tagName === 'BODY') {
+            if (e.key === '/' && document.activeElement && document.activeElement.tagName === 'BODY') {
                 e.preventDefault();
                 showContactModal();
             }
@@ -220,23 +253,13 @@
         });
     }
 
-    function setupLogoInteraction() {
-        const logo = document.querySelector('.logo-svg');
-        if (!logo) return;
-
-        logo.style.cursor = 'pointer';
-        logo.addEventListener('click', () => {
-            window.location.href = 'index.html';
-        });
-    }
-
     function markActiveNav() {
         const currentPage = document.body.dataset.page;
         if (!currentPage || currentPage === 'home') return;
 
         document.querySelectorAll('[data-nav-page]').forEach(link => {
             if (link.dataset.navPage === currentPage) {
-                link.classList.add('active', 'text-black');
+                link.classList.add('active');
             }
         });
     }
@@ -255,7 +278,6 @@
         setupContactModal();
         setupKeyboardControls();
         setupSmoothScroll();
-        setupLogoInteraction();
         markActiveNav();
     }
 
