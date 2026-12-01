@@ -30,48 +30,28 @@
             nav.setAttribute('aria-modal', 'true');
             nav.setAttribute('aria-label', 'Mobile navigation');
             nav.innerHTML = `
-                <div class="px-6 py-5 border-b border-[#677381]/30 flex items-center justify-between bg-black/80 backdrop-blur-md">
+                <div class="px-6 py-5 border-b border-white/15 flex items-center justify-between bg-black">
                     <a href="index.html" class="flex items-center">
                         <img src="assets/sigaint-logo-white.svg" alt="Sigaint" class="h-8 w-auto">
                     </a>
-                    <button type="button" data-action="close-drawer" class="w-11 h-11 flex items-center justify-center text-[#9aa5b1] hover:text-white border border-[#677381]/30 rounded-md text-2xl leading-none" aria-label="Close menu">&times;</button>
+                    <button type="button" data-action="close-drawer" class="w-11 h-11 flex items-center justify-center text-[#9aa5b1] hover:text-white border border-white/20 text-2xl leading-none" aria-label="Close menu">&times;</button>
                 </div>
 
                 <div class="flex-1 px-6 py-10 flex flex-col justify-between overflow-y-auto">
-                    <div class="flex flex-col divide-y divide-[#677381]/20">
-                        <a href="${homeLink('#capabilities')}" class="py-4 flex items-center justify-between text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">
-                            <span>Capabilities</span>
-                            <span class="font-mono-tech text-xs text-[#677381]">01</span>
-                        </a>
-                        <a href="${homeLink('#experience')}" class="py-4 flex items-center justify-between text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">
-                            <span>Experience</span>
-                            <span class="font-mono-tech text-xs text-[#677381]">02</span>
-                        </a>
-                        <a href="${homeLink('#engagements')}" class="py-4 flex items-center justify-between text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">
-                            <span>Engagements</span>
-                            <span class="font-mono-tech text-xs text-[#677381]">04</span>
-                        </a>
-                        <a href="about.html" class="py-4 flex items-center justify-between text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">
-                            <span>About</span>
-                            <span class="font-mono-tech text-xs text-[#677381]">05</span>
-                        </a>
-                        <a href="approach.html" class="py-4 flex items-center justify-between text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">
-                            <span>Our Approach</span>
-                            <span class="font-mono-tech text-xs text-[#677381]">06</span>
-                        </a>
-                        <a href="careers.html" class="py-4 flex items-center justify-between text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">
-                            <span>Careers</span>
-                            <span class="font-mono-tech text-xs text-[#677381]">07</span>
-                        </a>
+                    <div class="flex flex-col divide-y divide-white/15">
+                        <a href="${homeLink('#capabilities')}" class="py-4 text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">Expertise</a>
+                        <a href="${homeLink('#engagements')}" class="py-4 text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">Engagements</a>
+                        <a href="about.html" class="py-4 text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">About</a>
+                        <a href="approach.html" class="py-4 text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">Approach</a>
+                        <a href="careers.html" class="py-4 text-xl font-medium text-white hover:text-[#00C9C8] transition-colors">Careers</a>
                     </div>
 
                     <div class="pt-8 space-y-4">
                         <button type="button" data-action="consultation"
-                                class="btn-primary w-full py-4 px-6 text-base">
-                            <span>Request Consultation</span>
-                            <i class="fa-solid fa-arrow-right text-sm"></i>
+                                class="btn-primary w-full py-4 px-6 text-sm uppercase tracking-[0.1em]">
+                            <span>Request a consultation</span>
                         </button>
-                        <p class="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#677381] text-center">
+                        <p class="text-xs uppercase tracking-[0.14em] text-[#677381] text-center">
                             Australian Owned • Remote-First
                         </p>
                     </div>
